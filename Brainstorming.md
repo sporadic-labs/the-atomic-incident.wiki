@@ -29,3 +29,4 @@
 - Light as an obstacle to enemies
 - Dig through walls
 - Turn-based rouge-like models ([Crypt of the NecroDancer](http://necrodancer.com/), [Super-W-Hack!](https://amidos2006.itch.io/super-w-hack))
+- Rogue-like dungeon exploration, player has a light that doesn't diminish w/ limited radius, player can activate lanterns w/ different colors in each room, different colors do different things (enemies are weak/strong to them, reveal chests/doors/passageways, etc.), lights can be combined to some effect
